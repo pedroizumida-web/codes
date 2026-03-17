@@ -1,4 +1,6 @@
 # codes JavaScript
+o siatema permite o cadastro do cliente através do ** cel_cliente
+
 
 -----> JavaScript
 
